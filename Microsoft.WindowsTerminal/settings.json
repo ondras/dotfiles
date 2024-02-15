@@ -46,7 +46,7 @@
         "defaults": 
         {
             "antialiasingMode": "cleartype",
-            "colorScheme": "Campbell",
+            "colorScheme": "Vintage",
             "font": 
             {
                 "face": "Input",
@@ -54,7 +54,7 @@
             },
             "padding": "2",
             "scrollbarState": "hidden",
-            "useAtlasEngine": false
+            "useAtlasEngine": true
         },
         "list": 
         [

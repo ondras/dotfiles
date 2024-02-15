@@ -15,5 +15,14 @@
     "security.workspace.trust.enabled": false,
     "python.analysis.typeCheckingMode": "basic",
     "workbench.colorTheme": "One Dark Pro Darker",
-    "workbench.sideBar.location": "right"
+    "workbench.sideBar.location": "right",
+    "deno.path": "C:\\Programs\\deno.exe",
+    "security.allowedUNCHosts": [
+        "wsl$"
+    ],
+    "markdown.preview.fontSize": 18,
+    "markdown.preview.typographer": true,
+    "github.copilot.enable": {
+        "markdown": "true"
+    }
 }
