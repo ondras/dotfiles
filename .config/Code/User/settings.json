@@ -24,5 +24,56 @@
     "markdown.preview.typographer": true,
     "github.copilot.enable": {
         "markdown": "true"
+    },
+    "github.copilot.editor.enableAutoCompletions": true,
+    "cSpell.language": "en,cs",
+    "cSpell.enabled": true,
+    "github.copilot.advanced": {},
+    "cSpell.userWords": [
+        "callbacku",
+        "callbacky",
+        "canvasem",
+        "canvasu",
+        "Emscripten",
+        "favikonku",
+        "gettery",
+        "kliknuli",
+        "Kliknuto",
+        "naimplementovat",
+        "notifikační",
+        "originem",
+        "originu",
+        "originy",
+        "polyfillem",
+        "polyfillu",
+        "polyfilly",
+        "Reactu",
+        "Scriptem",
+        "Scriptová",
+        "Scriptové",
+        "Scriptového",
+        "Scriptovém",
+        "Scriptovému",
+        "Scriptovou",
+        "Scriptový",
+        "Scriptových",
+        "Scriptovým",
+        "Scriptovými",
+        "Scriptu",
+        "settery"
+    ],
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "chat.viewSessions.orientation": "stacked",
+    "chat.tools.urls.autoApprove": {
+        "https://code.visualstudio.com": true,
+        "https://github.com/microsoft/vscode/wiki/*": true,
+        "https://docs.github.com": {
+            "approveRequest": false,
+            "approveResponse": true
+        },
+        "https://opencode.ai": true,
+        "https://docs.deno.com": true,
+        "https://oris.ceskyorientak.cz": true,
+        "https://jsr.io": true
     }
 }
