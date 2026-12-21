@@ -15,7 +15,6 @@
     "security.workspace.trust.enabled": false,
     "python.analysis.typeCheckingMode": "basic",
     "workbench.colorTheme": "One Dark Pro Darker",
-    "workbench.sideBar.location": "right",
     "deno.path": "C:\\Programs\\deno.exe",
     "security.allowedUNCHosts": [
         "wsl$"
@@ -75,5 +74,6 @@
         "https://docs.deno.com": true,
         "https://oris.ceskyorientak.cz": true,
         "https://jsr.io": true
-    }
+    },
+    "workbench.sideBar.location": "right"
 }
